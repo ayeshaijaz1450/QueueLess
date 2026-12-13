@@ -1,0 +1,134 @@
+
+/* QueueLess Professional Notification Center */
+
+.notification-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.notification-count,
+.notification-new {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 21px;
+  height: 21px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #800f3f;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.notification-unread-summary {
+  color: #800f3f;
+  font-weight: 700;
+  background: #f9e2ec;
+  border-radius: 999px;
+  padding: 8px 13px;
+  white-space: nowrap;
+}
+
+.notification-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.notification-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 18px;
+  border: 1px solid #ead8e0;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgba(79, 20, 48, 0.045);
+  transition: 0.2s ease;
+}
+
+.notification-card:hover {
+  transform: translateY(-2px);
+  border-color: #dba9bd;
+  box-shadow: 0 9px 22px rgba(79, 20, 48, 0.08);
+}
+
+.notification-card.notification-unread {
+  border-color: #e2b4c7;
+  background: #fff4f8;
+}
+
+.notification-card.notification-read {
+  opacity: 0.9;
+}
+
+.notification-icon {
+  display: flex;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #f9e2ec;
+  color: #800f3f;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.notification-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.notification-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.notification-title-row h3 {
+  margin: 0;
+  color: #351c2a;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.notification-content p {
+  margin: 7px 0;
+  color: #594653;
+  line-height: 1.55;
+}
+
+.notification-content small {
+  color: #806b77;
+  font-size: 12px;
+}
+
+.notification-read-button {
+  flex: 0 0 auto;
+  align-self: center;
+  white-space: nowrap;
+}
+
+.notifications-back-link {
+  margin-top: 22px;
+}
+
+@media (max-width: 650px) {
+  .notification-card {
+    flex-wrap: wrap;
+    padding: 14px;
+  }
+
+  .notification-content {
+    flex-basis: calc(100% - 60px);
+  }
+
+  .notification-read-button {
+    margin-left: 57px;
+  }
+}
