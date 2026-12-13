@@ -1,16 +1,141 @@
-# React + Vite
+# QueueLess – Smart Queue & Appointment Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### Less Waiting. Better Managing.
 
-Currently, two official plugins are available:
+QueueLess is a web-based appointment and queue management system designed to make appointment scheduling and queue handling easier and more organized.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The system provides patients with an online appointment booking experience while allowing staff to manage appointments and monitor their status through a dedicated dashboard.
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Traditional appointment systems can involve long waiting times and inefficient queue handling. QueueLess aims to improve this experience through digital appointment requests, queue tracking, and timely notifications.
 
-## Expanding the Oxlint configuration
+## Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Patient Features
+- User registration and login
+- Online appointment booking
+- Hospital selection
+- Department and doctor selection
+- Appointment date and time selection
+- Digital token and queue information
+- Personal appointment dashboard
+- View and manage appointments
+- Cancel/delete appointments
+- Notifications and unread notification count
+- Mark notifications as read
+
+### Staff Features
+- Dedicated staff dashboard
+- View patient appointments
+- Manage appointment records
+- Update appointment statuses
+- Role-based dashboard access
+
+### Website Features
+- Modern and responsive interface
+- Home and About pages
+- Organized navigation
+- Patient and staff interfaces
+- Burgundy and soft pink visual theme
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| Vite | Development server and build tool |
+| JavaScript | Application functionality |
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive layout |
+| PHP | Backend API integration |
+| MySQL | Database requirement |
+
+**Note:** The uploaded project contains the React frontend. PHP API files and MySQL database setup are required separately for complete backend functionality.
+
+## Project Structure
+
+```text
+QueueLess/
+│
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+│
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   ├── main.jsx
+│   ├── queuelesspages.css
+│   └── notificationcenter.css
+│
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## Installation & Setup
+
+Follow these steps to run the frontend locally.
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+**2. Open the project folder**
+
+```bash
+cd QueueLess
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open the local URL**
+
+Vite will provide a local development URL, usually:
+
+```text
+http://localhost:5173
+```
+
+## Backend Configuration
+
+QueueLess communicates with PHP API endpoints for authentication, appointments, notifications, and staff operations.
+
+The frontend expects the API at:
+
+```text
+/queueless-api
+```
+
+For local development, it uses:
+
+```text
+http://localhost/queueless-api
+```
+
+A PHP backend and configured MySQL database are required to use the complete application functionality.
+
+## Project Goal
+
+The goal of QueueLess is to reduce unnecessary waiting, simplify appointment scheduling, and improve queue management through a convenient digital platform.
+
+---
+
+### QueueLess
+**Less Waiting. Better Managing.**
